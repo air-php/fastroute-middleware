@@ -2,7 +2,7 @@
 
 namespace Air\Middleware;
 
-use DI\InvokerInterface;
+use Invoker\InvokerInterface;
 use FastRoute\Dispatcher;
 use Psr\Http\Message\ServerRequestInterface;
 use Psr\Http\Message\ResponseInterface;
@@ -25,7 +25,7 @@ class FastRoute
      * @param Dispatcher $dispatcher
      * @param InvokerInterface|null $container
      */
-    public function __construct(Dispatcher $dispatcher, InvokerInterface $container = null)
+    public function __construct(Dispatcher $dispatcher, ?InvokerInterface $container = null)
     {
         $this->dispatcher = $dispatcher;
         $this->container = $container;
